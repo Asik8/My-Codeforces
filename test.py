@@ -1,7 +1,3 @@
-
-import pyautogui
-n=int(input())
-for i in range(n):
-    for j in range(i+1):
-        pyautogui.write('*')
-    pyautogui.press('enter')
+a=int(input("Enter the first number. "))
+b=int(input("Enter the second number. "))
+print(a+b)
