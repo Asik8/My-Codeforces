@@ -12,7 +12,6 @@
 using namespace std;
 #define ll long long
 
-#define yn(f) cout << (f ? "YES\n" : "NO\n");
 #define pbk push_back
 #define pi pair<ll,ll>
 #define rtc(x) {cout<<x<<endl; return;} 
