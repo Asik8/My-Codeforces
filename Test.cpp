@@ -12,6 +12,7 @@
 using namespace std;
 #define ll long long
 
+#define yn(f) cout << (f ? "YES\n" : "NO\n");
 #define pbk push_back
 #define pi pair<ll,ll>
 #define rtc(x) {cout<<x<<endl; return;} 
@@ -28,7 +29,7 @@ using namespace std;
 #define flx(x1) for(auto x:x1) ct(x) elc
 #define acv(x1,x) for(auto x:x1)
 #define acp(x1,x,y) for(auto [x,y]:x1)
-#define forni for(int i=0;i<n;i++)
+#define forni for(ll i=0;i<n;i++)
 #define all(x1) x1.begin(),x1.end()
 #define allr(x1) x1.rbegin(),x1.rend()
 #define srt(x1) sort(all(x1));
@@ -36,15 +37,23 @@ using namespace std;
 #define vec(x) vector<x>
 #define FastIN {ios::sync_with_stdio(false); cin.tie(NULL);}
 
+void asikM(){
+    ll n;
+    cin>>n;
+    if(n<=3){
+        cout<<-1<<endl;
+        return;
+    }
+    cout<<"4 2 3 1 ";
+    for(ll i=5;i<=n;i++)
+        cout<<i<<" ";
+    cout<<endl;
+}
 
 int main() {
-    FastIN ll t;
+    FastIN ll t=1; 
     cin>>t;
-    while(t--) {
-        ll n;
-        cin>>n;
-        vector<ll>v(n);
-        for(auto& x:v) cin>>x; 
-    }
+    while(t--){asikM();}
     return 0;
 }
+
